@@ -34,4 +34,17 @@ PHP
 *från terminalen gå in till /public_html
 *gör en fil vid namn info.php
 *skriv i filen
+----
+//Då borde nya databasen komma upp.
 
+id int unsigned auto-increment primary
+
+create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
+//lägger till en table i test
+
+show tables;
+
+alter table test add body varchar(255) not null;
+
+describe test;
+//det visar vad som är i test +-------+------------------+------+-----+---------+----------------+ | Field | Type | Null | Key | Default | Extra | +-------+------------------+------+-----+---------+----------------+ | id | int(10) unsigned | NO | PRI | NULL | auto_increment | | body | varchar(255) | NO | | NULL | | +-------+------------------+------+-----+---------+----------------+
