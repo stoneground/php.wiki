@@ -23,7 +23,7 @@ sudo mysql -u root
 #kommandon sudo service restart
 ---
 PHP
-*Kör de här i etc/apache2/
+#*Kör de här i etc/apache2/
 
 *sudo a2enmod userdir
 *sudo service apache2 rastart
