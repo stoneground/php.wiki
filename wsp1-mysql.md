@@ -48,3 +48,24 @@ alter table test add body varchar(255) not null;
 
 describe test;
 //det visar vad som är i test +-------+------------------+------+-----+---------+----------------+ | Field | Type | Null | Key | Default | Extra | +-------+------------------+------+-----+---------+----------------+ | id | int(10) unsigned | NO | PRI | NULL | auto_increment | | body | varchar(255) | NO | | NULL | | +-------+------------------+------+-----+---------+----------------+
+---
+insert into test (body) values ("jag hoppas att det funkar");
+
+select * from test;
+
+use sqlinfo;
+
+create table tweet;
+
+create table tweet (id int unsigned auto_increment, body varchar(140) not null, primary key(id)) engine=innodb;
+
+describe tweet;
+
+alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
+
+alter table tweet add author varchar(100) not null;
+
+insert into tweet (body, created_at, author) values ("hello world", now(), now(), 
+"hampus");
+
+select * from tweet;
